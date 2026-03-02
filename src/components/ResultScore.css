@@ -1,0 +1,12 @@
+.result-score {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.result-score .earned {
+  color: #10b981;
+}
+
+.result-score .max {
+  color: #6b7280;
+}
